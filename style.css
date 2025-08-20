@@ -1,0 +1,143 @@
+body {
+  background-color: #f7f7f7;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 1050px;
+}
+
+.info {
+  flex: 1;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+
+.info h2 {
+  margin: 0 0 10px;
+}
+
+.cod {
+  color: gray;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.price {
+  color: rgb(143, 116, 242);
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.colors {
+  margin-bottom: 20px;
+}
+
+.color {
+  color: rgb(0, 0, 0);
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.colors button {
+  margin: 8px;
+  width: 35px;
+  height: 35px;
+  border: 2px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.colors button:active {
+  border: 2px solid black;
+}
+
+.colors .red { 
+  background: red; 
+}
+
+.colors .blue {
+   background: #49b3e8;
+}
+
+.colors .purple {
+   background: purple; 
+}
+
+.colors .orange { 
+  background: orange; 
+}
+
+.colors .yellow {
+  background-color: yellow;
+}
+
+.sizes {
+  margin-bottom: 20px;
+}
+
+.sizes p {
+  color: rgb(0, 0, 0);
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+.size-b {
+  padding: 8px 14px;
+  margin: 5px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.size-b:active {
+  background: #f2f2f2;
+  border-color: #000000;
+}
+
+
+.add-to-cart {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #8863de;
+  color: white;
+  border-radius: 8px;
+  font-size: 16px;
+  text-decoration: none ;
+  font-weight: bold;
+  transition: 0.5s;
+}
+
+.add-to-cart:active{
+  background-color: #f2f2f2;
+  border-color: #000000;
+}
+
+.image {
+  flex: 1;
+  background: #f2f2f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.image img {
+  max-width: 100%;
+  max-height: 90;
+}
